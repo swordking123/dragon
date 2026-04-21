@@ -1,0 +1,31 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 构建产物
+dist/
+build/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Node.js
+node_modules/
+npm-debug.log
+
+# 日志
+*.log
+
+# 临时文件
+tmp/
+temp/
